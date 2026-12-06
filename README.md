@@ -2,4 +2,5 @@
 
 I WILL SEND A FRIEND REQUEST IF I SEE YOU HAVE A TDU HORSE!! 
 
-my tree!!! ----> https://decomytree.net/t/GvmKkN
+my tree!!! ----> https://colormytree.me/2026/01KBBJ8BSY2EQ415NWMF9C21T0
+https://decomytree.net/t/GvmKkN (old one... used the wrong website oopsies....)
